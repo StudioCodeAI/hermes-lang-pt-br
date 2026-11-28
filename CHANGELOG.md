@@ -4,6 +4,12 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
+## 1.2.9 — 2026-11-28
+
+- **Semantic resync against `main` @ `09599f09`**: upstream commit `09599f09` (2026-11-27, *keep 5m chats warm between messages, compact them at the edge*) reworded the English value of `gateway.context.cache_tier_pending` — the tier rule is now "5m until the 5-minute cache first expires, then 1h", no longer "until the first pause over 5 minutes". The pt-BR value now reads *Nível: 5m até o cache de 5 minutos expirar pela primeira vez, depois 1h.*, mirroring the bundled `pt` locale.
+- **Value-only change**: no key was added or dropped, so key-based drift/verify checks cannot flag it; caught by auditing the upstream `locales/en.yaml` patch. `gateway.context.cache_warming_off` was audited too and already matches the current English meaning (*missed twice*).
+- **Core (100.0% — 3,577/3,577)**, **TUI (100.0% — 1,445/1,445)** and **Desktop (99.8% — 5,706/5,715)**: key counts unchanged; `tools/verify_pack.py --ref main` passes with 0 errors, 0 unknown keys and 0 placeholder divergences.
+
 ## 1.2.8 — 2026-11-27
 
 - **Resync against `main` @ `5fed6742`**: upstream commits `1bcd1171` + `5fed6742` (2026-11-26, *list catalog platforms that are not installed and install them on pick* / *offer only official and verified catalog platforms*) added a new Desktop `messaging.catalog` block. Its 10 text keys are now translated. Additive only — no existing translation changed, 0 stale keys.

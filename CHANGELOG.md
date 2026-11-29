@@ -4,6 +4,14 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
+## 1.2.10 — 2026-11-29
+
+- **Resync against `main` @ `78813861`**: the upstream slash-command refactor (28–29/11) retired the folded and legacy command names, reworded the billing flows, surfaced the prompt-cache state in the status bars and `/usage`, retired `/heartbeat` into `/loop`, and moved DingTalk/Feishu/WeCom/Weixin out of core into plugins.
+- **Core (100.0% — 3,540/3,540)**: 35 new keys translated (mute toggle, `/resume` listing footers, `/billing` usage and outage replies, prompt-cache labels, `/reload` and `/backup` usage, the retired-name notice, folded-command descriptions); 72 stale keys dropped (47 from the slash refactor and the platform-plugin extraction, 25 from `/heartbeat`); 55 existing values resynced to the new command names (`/billing topup|upgrade`, `/reload mcp|skills`, `/resume`, `/platforms`, `/goal`, `/help`, `/backup snapshot|export|import`, `/verbose focus`, `/statusbar battery|indicator`, `/pet hatch`), including the `nav_next`/`nav_prev` placeholder fix (`/{command} {page}`).
+- **TUI (100.0% — 1,452/1,452)**: 7 new keys (retired notice, `/reload` usage, prompt-cache usage lines and status badges, `/billing` usage); 26 existing values resynced to the new command names. Key-based checks cannot see value-only changes on any surface — these were caught by auditing the upstream `en/` patches.
+- **Desktop (99.8% — 5,703/5,713)**: 5 new text keys (prompt-cache status-bar labels, cold title and toggle; the `/backup` usage notice); 8 stale keys dropped (7 folded `commandDescs` + `/heartbeat`); the `usage_window` error body now names `/billing topup`. The 10 remaining untranslated entries are non-text leaves a text-only pack must not carry — the 9 known arrays/functions plus the new function-valued `shell.statusbar.promptCacheLiveTitle`.
+- `tools/verify_pack.py --ref main`: **PASS** — 0 errors, 0 unknown keys, 0 placeholder divergences; `hermes plugins validate`: **Validation passed**.
+
 ## 1.2.9 — 2026-11-28
 
 - **Semantic resync against `main` @ `09599f09`**: upstream commit `09599f09` (2026-11-27, *keep 5m chats warm between messages, compact them at the edge*) reworded the English value of `gateway.context.cache_tier_pending` — the tier rule is now "5m until the 5-minute cache first expires, then 1h", no longer "until the first pause over 5 minutes". The pt-BR value now reads *Nível: 5m até o cache de 5 minutos expirar pela primeira vez, depois 1h.*, mirroring the bundled `pt` locale.

@@ -4,6 +4,13 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
+## 1.2.11 — 2026-11-30
+
+- **Resync against `main` @ `ebab838d`**: upstream commits `c86c9fa4` + `ebab838d` (2026-11-30, *an Inbox for scheduled-job results in Desktop and Web, continuable in place* / *answer the review*) added a new Desktop `inbox` page, its notification kind and its sidebar nav entry. Additive only — no existing translation changed, 0 stale keys.
+- **Desktop (99.8% — 5,718/5,730)**: 15 new text keys translated — the `inbox` page copy (`title`, `loading`, `loadFailed`, `emptyTitle`, `emptyDesc`, `running`, `unread`, `noPreview`, `refresh`, `refreshing`, `markReadFailed`, `newResultsBody`), the notification kind `settings.notifications.kinds.inbox.label`/`.description`, and `sidebar.nav.inbox`. The 12 remaining untranslated entries are non-text leaves a text-only pack must not carry: the 10 known arrays/functions plus the 2 new function-valued Inbox leaves (`inbox.unreadCount` and `inbox.newResultsTitle`, both `(count) => …`).
+- **Core (100.0% — 3,540/3,540)** and **TUI (100.0% — 1,452/1,452)**: unchanged — upstream added and dropped nothing on these surfaces (no `locales/en.yaml` or `ui-tui/src/i18n/en` commits since the 1.2.10 sync).
+- New keys carry no placeholders; `tools/verify_pack.py --ref main`: **PASS** — 0 errors, 0 unknown keys, 0 placeholder divergences; `hermes plugins validate`: **Validation passed**.
+
 ## 1.2.10 — 2026-11-29
 
 - **Resync against `main` @ `78813861`**: the upstream slash-command refactor (28–29/11) retired the folded and legacy command names, reworded the billing flows, surfaced the prompt-cache state in the status bars and `/usage`, retired `/heartbeat` into `/loop`, and moved DingTalk/Feishu/WeCom/Weixin out of core into plugins.

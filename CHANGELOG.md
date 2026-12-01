@@ -4,6 +4,13 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
+## 1.2.12 — 2026-12-01
+
+- **Resync against `main` @ `e0316cae`**: upstream commit `e0316cae` (2026-12-01, *warn home channels before a Nous Portal sign-in expires*) added one new core key. Additive only — no existing translation changed, 0 stale keys, no value-only edits (EN patch audited).
+- **Core (100.0% — 3,541/3,541)**: 1 new key translated — `gateway.nous_grant.expiring`, the gateway notice that warns home channels before the Nous Portal OAuth grant expires, with the `{when}`/`{days}` placeholders and the `hermes auth add nous --type oauth` renewal command preserved exactly.
+- **TUI (100.0% — 1,452/1,452)** and **Desktop (99.8% — 5,718/5,730)**: unchanged — no `ui-tui/src/i18n/en` or `apps/desktop/src/i18n` commits since the 1.2.11 sync. The 12 Desktop entries left untranslated remain the known non-text leaves (arrays/functions) a text-only pack must not carry.
+- `tools/verify_pack.py --ref main`: **PASS** — 0 errors, 0 unknown keys, 0 placeholder divergences; `hermes plugins validate`: **Validation passed**.
+
 ## 1.2.11 — 2026-11-30
 
 - **Resync against `main` @ `ebab838d`**: upstream commits `c86c9fa4` + `ebab838d` (2026-11-30, *an Inbox for scheduled-job results in Desktop and Web, continuable in place* / *answer the review*) added a new Desktop `inbox` page, its notification kind and its sidebar nav entry. Additive only — no existing translation changed, 0 stale keys.

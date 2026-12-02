@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "352b249f67fb",
+ "ref": "d3fc37d081d254498a46226bdd2670f04fd082ad",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -700,6 +700,12 @@
   "freeTier.statusLabel": [
    "0"
   ],
+  "inbox.newResultsTitle": [
+   "0"
+  ],
+  "inbox.unreadCount": [
+   "0"
+  ],
   "install.authNeedsOauth": [
    "0"
   ],
@@ -736,6 +742,15 @@
    "0"
   ],
   "messaging.approvedUsers": [
+   "0"
+  ],
+  "messaging.catalog.installFailed": [
+   "0"
+  ],
+  "messaging.catalog.installed": [
+   "0"
+  ],
+  "messaging.catalog.intro": [
    "0"
   ],
   "messaging.clearField": [
@@ -846,6 +861,16 @@
   ],
   "modelPicker.resetsIn": [
    "0"
+  ],
+  "modelPicker.usageBasis": [
+   "0"
+  ],
+  "modelPicker.usageLessTip": [
+   "0"
+  ],
+  "modelPicker.usageMultiplierTip": [
+   "0",
+   "1"
   ],
   "notifications.mcp.disableFailed": [
    "0"
@@ -1124,6 +1149,9 @@
    "0"
   ],
   "promptNotices.sessionCommands.steerQueued": [
+   "0"
+  ],
+  "promptNotices.sessionCommands.titleSet": [
    "0"
   ],
   "promptNotices.sessionCommands.undidOne": [
@@ -1729,6 +1757,13 @@
   "settings.providers.removedMessage": [
    "0"
   ],
+  "settings.providers.revokeFailedMessage": [
+   "0"
+  ],
+  "settings.providers.revokeFailedMessageWithUrl": [
+   "0",
+   "1"
+  ],
   "settings.sessions.defaultDirUpdated": [
    "0"
   ],
@@ -1854,6 +1889,10 @@
   "shell.gatewayMenu.connection": [
    "0"
   ],
+  "shell.gatewayMenu.machineStatus": [
+   "0",
+   "1"
+  ],
   "shell.modelMenu.limitedTip": [
    "0",
    "1"
@@ -1971,6 +2010,9 @@
    "0",
    "1"
   ],
+  "shell.statusbar.promptCacheLiveTitle": [
+   "0"
+  ],
   "shell.statusbar.providerModelTitle": [
    "0",
    "1"
@@ -2034,6 +2076,15 @@
    "0"
   ],
   "sidebar.toolCallCount": [
+   "0"
+  ],
+  "simplifiedAgents.chatCount": [
+   "0"
+  ],
+  "simplifiedAgents.chatCountAtLeast": [
+   "0"
+  ],
+  "simplifiedAgents.showAllChats": [
    "0"
   ],
   "skillDeepLink.installComplete": [
@@ -2235,6 +2286,12 @@
    "0"
   ],
   "skills.plugins.updatedGit": [
+   "0"
+  ],
+  "skills.plugins.updatesAvailable": [
+   "0"
+  ],
+  "skills.showAllToolsets": [
    "0"
   ],
   "skills.toggleToolset": [

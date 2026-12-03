@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "d3fc37d081d254498a46226bdd2670f04fd082ad",
+ "ref": "403e21026342e4fb5856fee10926213e10b9e678",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -689,6 +689,15 @@
    "1"
   ],
   "firstRun.useName": [
+   "0"
+  ],
+  "freePlanLimit.body": [
+   "0"
+  ],
+  "freePlanLimit.sendsAt": [
+   "0"
+  ],
+  "freePlanLimit.status": [
    "0"
   ],
   "freeTier.busyBody": [
@@ -2063,6 +2072,39 @@
    "0"
   ],
   "sidebar.row.ownedByProfile": [
+   "0"
+  ],
+  "sidebar.row.popoverDelegatingAdvanced": [
+   "0"
+  ],
+  "sidebar.row.popoverDelegatingSimple": [
+   "0"
+  ],
+  "sidebar.row.popoverWorkingAdvanced": [
+   "0"
+  ],
+  "sidebar.row.popoverWorkingSimple": [
+   "0"
+  ],
+  "sidebar.row.rollupNeedsYou": [
+   "0"
+  ],
+  "sidebar.row.rollupRunning": [
+   "0"
+  ],
+  "sidebar.row.rollupWorking": [
+   "0"
+  ],
+  "sidebar.row.srDelegatingAdvanced": [
+   "0"
+  ],
+  "sidebar.row.srDelegatingSimple": [
+   "0"
+  ],
+  "sidebar.row.statusDelegatingAdvanced": [
+   "0"
+  ],
+  "sidebar.row.statusDelegatingSimple": [
    "0"
   ],
   "sidebar.row.untitledChat": [

@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "403e21026342e4fb5856fee10926213e10b9e678",
+ "ref": "ff032cf91d5f74f2568fd3774d02cb5251e34314",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -523,9 +523,6 @@
   "connectorsPage.dialog.appSwitch": [
    "0"
   ],
-  "connectorsPage.dialog.bothOn": [
-   "0"
-  ],
   "connectorsPage.dialog.disconnectTitle": [
    "0"
   ],
@@ -539,12 +536,6 @@
    "0"
   ],
   "connectorsPage.dialog.rulesAppOff": [
-   "0"
-  ],
-  "connectorsPage.dialog.wayNotConnected": [
-   "0"
-  ],
-  "connectorsPage.dialog.waysTitle": [
    "0"
   ],
   "connectorsPage.page.matchesElsewhere": [
@@ -1479,6 +1470,9 @@
   "settings.gateway.webAccess.modePublicDetail": [
    "0"
   ],
+  "settings.gateway.webAccess.multiAccount": [
+   "0"
+  ],
   "settings.gateway.webAccess.restartFailedBecause": [
    "0"
   ],
@@ -1607,9 +1601,6 @@
    "0",
    "1",
    "2"
-  ],
-  "settings.mcp.catalogInstallFailed": [
-   "0"
   ],
   "settings.mcp.costTokens": [
    "0"

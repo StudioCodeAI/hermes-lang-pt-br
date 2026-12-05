@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "ff032cf91d5f74f2568fd3774d02cb5251e34314",
+ "ref": "e3f1744541f45347d7b69345413ef924138c84e2",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -292,6 +292,12 @@
   "assistant.tool.failedMany": [
    "0"
   ],
+  "assistant.tool.notRecordedCalls": [
+   "0"
+  ],
+  "assistant.tool.previewSummary": [
+   "0"
+  ],
   "assistant.tool.recoveredMany": [
    "0"
   ],
@@ -430,10 +436,31 @@
   "common.tryHint": [
    "0"
   ],
+  "composer.announceListening": [
+   "0"
+  ],
+  "composer.announceTalking": [
+   "0"
+  ],
+  "composer.attachTipSimple": [
+   "0"
+  ],
   "composer.attachments": [
    "0"
   ],
   "composer.couldNotPreview": [
+   "0"
+  ],
+  "composer.fileAdded": [
+   "0"
+  ],
+  "composer.hermesListening": [
+   "0"
+  ],
+  "composer.hermesMuted": [
+   "0"
+  ],
+  "composer.hermesTalking": [
    "0"
   ],
   "composer.previewLabel": [
@@ -455,6 +482,9 @@
    "0"
   ],
   "composer.wakeWord": [
+   "0"
+  ],
+  "composer.wakeWordHint": [
    "0"
   ],
   "composer.wakeWordListening": [
@@ -871,6 +901,9 @@
   "modelPicker.usageMultiplierTip": [
    "0",
    "1"
+  ],
+  "notifications.errors.errorPage": [
+   "0"
   ],
   "notifications.mcp.disableFailed": [
    "0"
@@ -1310,6 +1343,10 @@
   "settings.backup.replace": [
    "0"
   ],
+  "settings.backup.routinesPaused": [
+   "0",
+   "1"
+  ],
   "settings.backup.stepRestore": [
    "0"
   ],
@@ -1660,6 +1697,9 @@
   "settings.model.subagents.routing.blockedUnregistered": [
    "0"
   ],
+  "settings.model.subagents.routing.contextExtended": [
+   "0"
+  ],
   "settings.model.subagents.routing.deleteConfirmNextDefault": [
    "0"
   ],
@@ -1763,6 +1803,9 @@
   "settings.providers.revokeFailedMessageWithUrl": [
    "0",
    "1"
+  ],
+  "settings.search.noResults": [
+   "0"
   ],
   "settings.sessions.defaultDirUpdated": [
    "0"
@@ -1939,6 +1982,9 @@
    "0",
    "1",
    "2"
+  ],
+  "shell.modelOptions.extendedContext": [
+   "0"
   ],
   "shell.modelOptions.sendsOnRoute": [
    "0"
@@ -2233,6 +2279,13 @@
    "0",
    "1"
   ],
+  "skills.plugins.restartRequiredBanner": [
+   "0",
+   "1"
+  ],
+  "skills.plugins.restartRequiredToast": [
+   "0"
+  ],
   "skills.plugins.settingsForm.saveFailed": [
    "0"
   ],
@@ -2485,6 +2538,12 @@
    "0"
   ],
   "updates.lastChecked": [
+   "0"
+  ],
+  "updates.latestBodyBackendAhead": [
+   "0"
+  ],
+  "updates.latestBodyBackendTrack": [
    "0"
   ],
   "updates.minAgo": [

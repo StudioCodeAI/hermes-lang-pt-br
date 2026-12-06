@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "e3f1744541f45347d7b69345413ef924138c84e2",
+ "ref": "a58c96e7a24e5a5ef385c6d02932b6885c81e13d",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -783,10 +783,19 @@
   "messaging.catalog.intro": [
    "0"
   ],
+  "messaging.clearConfirmDesc": [
+   "0"
+  ],
+  "messaging.clearConfirmTitle": [
+   "0"
+  ],
   "messaging.clearField": [
    "0"
   ],
   "messaging.disableAria": [
+   "0"
+  ],
+  "messaging.emptyQuery": [
    "0"
   ],
   "messaging.enableAria": [
@@ -856,6 +865,10 @@
   "messaging.relayLink.stepOpen": [
    "0"
   ],
+  "messaging.relayLink.unlinkConfirmDesc": [
+   "0",
+   "1"
+  ],
   "messaging.revokeAria": [
    "0"
   ],
@@ -878,6 +891,12 @@
    "0"
   ],
   "messaging.telegramQr.stillWaiting": [
+   "0"
+  ],
+  "messaging.turnOn": [
+   "0"
+  ],
+  "messaging.waitingChip": [
    "0"
   ],
   "messaging.waitingSince": [
@@ -1727,6 +1746,12 @@
   "settings.notifications.phonePresence.watchingWindow": [
    "0"
   ],
+  "settings.personalities.deleteTitle": [
+   "0"
+  ],
+  "settings.personalities.editTitle": [
+   "0"
+  ],
   "settings.pluginPages.pageCount": [
    "0"
   ],
@@ -1929,7 +1954,16 @@
   "shell.approvalMode.ariaLabel": [
    "0"
   ],
+  "shell.gatewayMenu.collapseAgentsFor": [
+   "0"
+  ],
   "shell.gatewayMenu.connection": [
+   "0"
+  ],
+  "shell.gatewayMenu.deviceActions": [
+   "0"
+  ],
+  "shell.gatewayMenu.expandAgentsFor": [
    "0"
   ],
   "shell.gatewayMenu.machineStatus": [
@@ -2406,6 +2440,10 @@
   "statusStack.coding.behind": [
    "0"
   ],
+  "statusStack.coding.branchInFolder": [
+   "0",
+   "1"
+  ],
   "statusStack.coding.branchOffFrom": [
    "0"
   ],
@@ -2413,6 +2451,9 @@
    "0"
   ],
   "statusStack.coding.commitPlaceholder": [
+   "0"
+  ],
+  "statusStack.coding.sessionBranches": [
    "0"
   ],
   "statusStack.coding.switchFailed": [
@@ -2565,6 +2606,18 @@
    "0"
   ],
   "updates.version": [
+   "0"
+  ],
+  "updates.wait.forceConfirmBody": [
+   "0"
+  ],
+  "updates.wait.pillTooltip": [
+   "0"
+  ],
+  "updates.wait.preflightHeading": [
+   "0"
+  ],
+  "updates.wait.waitingCountdown": [
    "0"
   ],
   "webhooks.createFailed": [

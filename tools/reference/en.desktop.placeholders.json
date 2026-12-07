@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "a58c96e7a24e5a5ef385c6d02932b6885c81e13d",
+ "ref": "265aced6d7f988caa1318337ed846d9c6ea82502",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -358,7 +358,13 @@
   "catalog.installTitle": [
    "0"
   ],
+  "catalog.noCategoryMatches": [
+   "0"
+  ],
   "catalog.results": [
+   "0"
+  ],
+  "catalog.showAllCategories": [
    "0"
   ],
   "catalog.skillsFor": [
@@ -1497,15 +1503,6 @@
   "settings.gateway.authNeedsOauth": [
    "0"
   ],
-  "settings.gateway.cloudConnectedTo": [
-   "0"
-  ],
-  "settings.gateway.cloudOrgRole": [
-   "0"
-  ],
-  "settings.gateway.cloudStatusLabel": [
-   "0"
-  ],
   "settings.gateway.connectedTo": [
    "0",
    "1"
@@ -2131,6 +2128,9 @@
    "0"
   ],
   "sidebar.projects.toggle": [
+   "0"
+  ],
+  "sidebar.row.branchTag": [
    "0"
   ],
   "sidebar.row.deleteDesc": [

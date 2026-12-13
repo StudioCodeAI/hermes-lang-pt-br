@@ -4,6 +4,16 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
+## Unreleased
+
+- **Resync against `main` @ `f4affc580d`**: upstream opened the redesigned shell copy (`redesign.<area>.*`) to language packs ([#168631](https://github.com/NousResearch/hermes-agent/pull/168631)), so Connections, Routines, Library, the agent pages, first-run, Hermes Cloud machines and the new Settings can now be translated by this pack.
+- **Core (100.0% — 3,586/3,586)**: 44 new keys translated, 3 value-only rewrites, 0 stale.
+- **TUI (100.0% — 1,465/1,465)**: 14 new keys translated, 0 stale.
+- **Desktop (99.9% — 7,472/7,480)**: 1,452 new keys translated, 1,203 of them under `redesign.*`; 14 value-only rewrites; 1 stale key dropped (`commandCenter.maintenance.debugShareLinks`). The 8 remaining reference keys are 7 array/structured values and 1 empty English string.
+- English entries that branch on a boolean or an optional argument (`redesign.cloudMachines.disconnectConfirmDesc`, `notifications.voice.subscriptionRefused`, `composer.voiceAccessNextSubscription` and similar) use neutral wording that stays true in every branch, since a pack string has no conditionals.
+- Wording for part of the `redesign.*` keys adopted from @Bsector's proposal in [NousResearch/hermes-agent#166939](https://github.com/NousResearch/hermes-agent/pull/166939).
+- Desktop placeholder reference regenerated at `f4affc580d` (1,042 keys with placeholders out of 7,473).
+
 ## 1.2.18 — 2026-12-07
 
 - **Resync against `main` @ `265aced6d7`**: upstream (2026-12-06→07) rebuilt Hermes Cloud sign-in around machines instead of agent discovery — the whole `settings.gateway.cloud*` agent-picker family (connect, org switcher, saved-gateway rows, agent lists) is retired and replaced by a browser-pending strip (copy link / cancel) —, added live-state hover cards for GitHub PR links and Linear issue links in chat (state, branch, private-repo, priority, assignee and labels vocabulary), grouped the skills catalog categories under parents with inline category search (HADESK-530), tagged project chats with their worktree branch in the sidebar (HADESK-531) and kept "Open in new tab" first in the chat row menu with an explicit already-open affordance (HADESK-535), paginated the plugin screenshot viewer with previous/next controls, and renamed the free-tier exhaustion copy to point at Nous Portal sign-up or another provider instead of a refresh time. 37 new text keys translated across two surfaces; 29 stale keys dropped; 5 value-only rewrites.

@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "265aced6d7f988caa1318337ed846d9c6ea82502",
+ "ref": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -111,6 +111,9 @@
   "assistant.mcpSetup.authorized": [
    "0"
   ],
+  "assistant.mcpSetup.disabled": [
+   "0"
+  ],
   "assistant.mcpSetup.enabled": [
    "0"
   ],
@@ -129,10 +132,22 @@
   "assistant.mcpSetup.launchEnv": [
    "0"
   ],
+  "assistant.mcpSetup.launchPrevious": [
+   "0"
+  ],
   "assistant.mcpSetup.launchRemote": [
    "0"
   ],
+  "assistant.mcpSetup.removed": [
+   "0"
+  ],
   "assistant.mcpSetup.toolCount": [
+   "0"
+  ],
+  "assistant.mcpSetup.updated": [
+   "0"
+  ],
+  "assistant.thread.continuingWithModel": [
    "0"
   ],
   "assistant.thread.errorAuthKinds.api_key.title": [
@@ -164,6 +179,10 @@
   ],
   "assistant.thread.errorCodes.context_overflow.body": [
    "1"
+  ],
+  "assistant.thread.errorCodes.data_policy_denied.body": [
+   "1",
+   "0"
   ],
   "assistant.thread.errorCodes.empty_response.body": [
    "0"
@@ -274,6 +293,9 @@
   "assistant.thread.resumeWhenBackgroundDone": [
    "0"
   ],
+  "assistant.thread.reviewGroup": [
+   "0"
+  ],
   "assistant.thread.thoughtFor": [
    "0"
   ],
@@ -281,6 +303,18 @@
    "0"
   ],
   "assistant.thread.turnDuration": [
+   "0"
+  ],
+  "assistant.thread.waitingFirstToken": [
+   "0"
+  ],
+  "assistant.thread.waitingForModel": [
+   "0"
+  ],
+  "assistant.thread.waitingSlowModel": [
+   "0"
+  ],
+  "assistant.thread.workedFor": [
    "0"
   ],
   "assistant.thread.yesterday": [
@@ -352,6 +386,9 @@
   "catalog.discoverKind": [
    "0"
   ],
+  "catalog.filtersActive": [
+   "0"
+  ],
   "catalog.installComplete": [
    "0"
   ],
@@ -374,13 +411,22 @@
    "0",
    "1"
   ],
+  "catalog.sortedBy": [
+   "0"
+  ],
   "catalog.toolsets.callCount": [
    "0"
   ],
   "catalog.toolsets.toolCount": [
    "0"
   ],
+  "catalog.updateAllCount": [
+   "0"
+  ],
   "catalog.updatesAvailable": [
+   "0"
+  ],
+  "catalog.updatesFilter": [
    "0"
   ],
   "commandCenter.actions": [
@@ -487,6 +533,40 @@
   "composer.switchingProfile": [
    "0"
   ],
+  "composer.voiceAccessApiKeyOnly": [
+   "0"
+  ],
+  "composer.voiceAccessKeyAdded": [
+   "0"
+  ],
+  "composer.voiceAccessKeyMissing": [
+   "0"
+  ],
+  "composer.voiceAccessNextApiKey": [
+   "0"
+  ],
+  "composer.voiceAccessNextSubscription": [
+   "0"
+  ],
+  "composer.voiceAccessNoSubscription": [
+   "0",
+   "1"
+  ],
+  "composer.voiceAccessNotSignedIn": [
+   "0"
+  ],
+  "composer.voiceAccessSignedIn": [
+   "0"
+  ],
+  "composer.voiceAccessUse": [
+   "0"
+  ],
+  "composer.voiceEngineAutoPicked": [
+   "0"
+  ],
+  "composer.voiceEngineSignIn": [
+   "0"
+  ],
   "composer.wakeWord": [
    "0"
   ],
@@ -496,10 +576,21 @@
   "composer.wakeWordListening": [
    "0"
   ],
+  "composer.wakeWordNotSaved": [
+   "0"
+  ],
   "composer.wakeWordOff": [
    "0"
   ],
   "composer.wakeWordPausedVoice": [
+   "0"
+  ],
+  "composer.wakeWordPhraseTaken": [
+   "0",
+   "1",
+   "2"
+  ],
+  "composer.wakeWordUnspellable": [
    "0"
   ],
   "composer.willSendTo": [
@@ -908,6 +999,10 @@
   "messaging.waitingSince": [
    "0"
   ],
+  "modelPicker.customModelUse": [
+   "0",
+   "1"
+  ],
   "modelPicker.limitReached": [
    "0"
   ],
@@ -926,6 +1021,9 @@
   "modelPicker.usageMultiplierTip": [
    "0",
    "1"
+  ],
+  "notifications.configIssues.message": [
+   "0"
   ],
   "notifications.errors.errorPage": [
    "0"
@@ -966,10 +1064,46 @@
   "notifications.updateReadyMessage": [
    "0"
   ],
+  "notifications.voice.authFallbackQuota": [
+   "1",
+   "0",
+   "2"
+  ],
+  "notifications.voice.authFallbackRefused": [
+   "1",
+   "0",
+   "2"
+  ],
+  "notifications.voice.autoFallback": [
+   "0",
+   "1",
+   "2"
+  ],
   "notifications.voice.liveUnavailable": [
    "0"
   ],
+  "notifications.voice.promptApproval": [
+   "0"
+  ],
+  "notifications.voice.promptChoices": [
+   "0"
+  ],
   "notifications.voice.sayStopToEnd": [
+   "0"
+  ],
+  "notifications.voice.speechFailed": [
+   "0"
+  ],
+  "notifications.voice.speechKeyRejected": [
+   "0"
+  ],
+  "notifications.voice.subscriptionRefused": [
+   "0",
+   "1",
+   "0",
+   "2"
+  ],
+  "notifications.voice.useApiKey": [
    "0"
   ],
   "onboarding.connectedPicking": [
@@ -1237,6 +1371,435 @@
   "prompts.vaultUnlockTitle": [
    "0"
   ],
+  "redesign.agentCapability.moreTools": [
+   "0"
+  ],
+  "redesign.agentCapability.plugins.bannerBody": [
+   "0"
+  ],
+  "redesign.agentCapability.showAll": [
+   "0"
+  ],
+  "redesign.agentCapability.skills.bannerBody": [
+   "0"
+  ],
+  "redesign.agentCapability.skills.builtInDesc": [
+   "0",
+   "1"
+  ],
+  "redesign.agentCapability.skills.summary": [
+   "0"
+  ],
+  "redesign.agentCapability.tools.offDesc": [
+   "0",
+   "1"
+  ],
+  "redesign.agentCapability.tools.summary": [
+   "0",
+   "1"
+  ],
+  "redesign.agentOverview.actionsValue": [
+   "0",
+   "1"
+  ],
+  "redesign.agentOverview.attentionChatApp": [
+   "0"
+  ],
+  "redesign.agentOverview.attentionRoutine": [
+   "0"
+  ],
+  "redesign.agentOverview.bulkDone": [
+   "0"
+  ],
+  "redesign.agentOverview.deleteAgentTitle": [
+   "0"
+  ],
+  "redesign.agentOverview.machineOffline": [
+   "0"
+  ],
+  "redesign.agentOverview.needsSetupSummary": [
+   "0",
+   "1"
+  ],
+  "redesign.agentOverview.routinesFailing": [
+   "0"
+  ],
+  "redesign.agentOverview.routinesValue": [
+   "0"
+  ],
+  "redesign.agentOverview.searchPlaceholder": [
+   "0",
+   "1"
+  ],
+  "redesign.agentOverview.skillsValue": [
+   "0",
+   "1"
+  ],
+  "redesign.agentOverview.usageValue": [
+   "0"
+  ],
+  "redesign.agentSettingsEditor.sttAutomatic": [
+   "0"
+  ],
+  "redesign.agentSettingsEditor.sttNotReady": [
+   "0"
+  ],
+  "redesign.chatItems.itemsButton": [
+   "0"
+  ],
+  "redesign.chatItems.seeAll": [
+   "0"
+  ],
+  "redesign.chatItems.version": [
+   "0"
+  ],
+  "redesign.cloudMachines.accountMenu": [
+   "0"
+  ],
+  "redesign.cloudMachines.disconnectConfirmDesc": [
+   "0"
+  ],
+  "redesign.cloudMachines.disconnectHandSavedDesc": [
+   "0"
+  ],
+  "redesign.cloudMachines.listStale": [
+   "0"
+  ],
+  "redesign.cloudMachines.removeAutoDesc": [
+   "0",
+   "1"
+  ],
+  "redesign.cloudMachines.removeAutoLegacyDesc": [
+   "0",
+   "1"
+  ],
+  "redesign.cloudMachines.rowTeam": [
+   "0"
+  ],
+  "redesign.cloudMachines.waking": [
+   "0"
+  ],
+  "redesign.connections.card.toolsOff": [
+   "0"
+  ],
+  "redesign.connections.card.toolsOn": [
+   "0"
+  ],
+  "redesign.connections.card.toolsSomeOn": [
+   "0",
+   "1"
+  ],
+  "redesign.connections.disconnect.body": [
+   "0"
+  ],
+  "redesign.connections.disconnect.title": [
+   "0"
+  ],
+  "redesign.connections.errors.connectTitle": [
+   "0"
+  ],
+  "redesign.connections.filters.activeFilters": [
+   "0"
+  ],
+  "redesign.connections.filters.noResultsQuery": [
+   "0"
+  ],
+  "redesign.connections.filters.resultCount": [
+   "0"
+  ],
+  "redesign.connections.filters.searchCategory": [
+   "0"
+  ],
+  "redesign.connections.filters.selectedCount": [
+   "0"
+  ],
+  "redesign.connections.filters.showConnections": [
+   "0"
+  ],
+  "redesign.connections.provider.account": [
+   "0"
+  ],
+  "redesign.connections.provider.disconnectBody": [
+   "0",
+   "0"
+  ],
+  "redesign.connections.provider.modelsBody": [
+   "0"
+  ],
+  "redesign.connections.removeAccount.body": [
+   "0"
+  ],
+  "redesign.connections.sections.seeAll": [
+   "0"
+  ],
+  "redesign.connections.sheet.connectedOn": [
+   "0"
+  ],
+  "redesign.connections.sheet.disconnectFailed": [
+   "0"
+  ],
+  "redesign.connections.sheet.finishSignInBody": [
+   "0"
+  ],
+  "redesign.connections.sheet.permissionsTooltip": [
+   "0"
+  ],
+  "redesign.connections.sheet.previewAll": [
+   "0"
+  ],
+  "redesign.connections.sheet.removeAccountBody": [
+   "0"
+  ],
+  "redesign.connections.sheet.removeAccountTitle": [
+   "0"
+  ],
+  "redesign.connections.sheet.removeFailed": [
+   "0"
+  ],
+  "redesign.connections.sheet.removedSuccess": [
+   "0"
+  ],
+  "redesign.connections.sheet.reviewAll": [
+   "0"
+  ],
+  "redesign.connections.sheet.signInBody": [
+   "0"
+  ],
+  "redesign.connections.sheet.signInWith": [
+   "0"
+  ],
+  "redesign.connections.sheet.toolsCount": [
+   "0"
+  ],
+  "redesign.connections.sheet.waitingFor": [
+   "0"
+  ],
+  "redesign.connections.toast.connected": [
+   "0"
+  ],
+  "redesign.connections.toast.disconnected": [
+   "0"
+  ],
+  "redesign.connections.toast.removed": [
+   "0"
+  ],
+  "redesign.connections.toast.renamed": [
+   "0"
+  ],
+  "redesign.connections.toast.toolsOff": [
+   "0"
+  ],
+  "redesign.connections.toast.toolsOn": [
+   "0"
+  ],
+  "redesign.connections.tools.pageSummary": [
+   "0",
+   "1",
+   "2"
+  ],
+  "redesign.connections.tools.pageTitle": [
+   "0"
+  ],
+  "redesign.connections.tools.searchAppTools": [
+   "0"
+  ],
+  "redesign.connections.tools.showTools": [
+   "0"
+  ],
+  "redesign.connections.tools.subtitle": [
+   "0"
+  ],
+  "redesign.connections.tools.summary": [
+   "0",
+   "1"
+  ],
+  "redesign.designSystem.copyName": [
+   "0"
+  ],
+  "redesign.designSystem.tokenCount": [
+   "0"
+  ],
+  "redesign.discovery.formerlyLine": [
+   "0"
+  ],
+  "redesign.discovery.renameSplash.atLeast": [
+   "0"
+  ],
+  "redesign.discovery.renameSplash.renamed": [
+   "0",
+   "1"
+  ],
+  "redesign.discovery.routineResult.description": [
+   "0",
+   "1"
+  ],
+  "redesign.library.imageSource": [
+   "0",
+   "1",
+   "2"
+  ],
+  "redesign.library.noMatchesDescription": [
+   "0"
+  ],
+  "redesign.library.page": [
+   "0"
+  ],
+  "redesign.library.position": [
+   "0",
+   "1"
+  ],
+  "redesign.library.range": [
+   "0",
+   "1",
+   "2"
+  ],
+  "redesign.library.summary": [
+   "0",
+   "1"
+  ],
+  "redesign.overviewActions.disconnectedTitle": [
+   "name"
+  ],
+  "redesign.portalBranch.branchOf": [
+   "0"
+  ],
+  "redesign.portalBranch.moreBranches": [
+   "0"
+  ],
+  "redesign.portalBranch.openParentChat": [
+   "0"
+  ],
+  "redesign.portalProjects.attachedFolderToast": [
+   "0"
+  ],
+  "redesign.portalProjects.createForAgent": [
+   "0"
+  ],
+  "redesign.portalProjects.createForAgentAndMove": [
+   "0",
+   "1"
+  ],
+  "redesign.portalProjects.createdToast": [
+   "0"
+  ],
+  "redesign.portalProjects.deleteConfirmTitle": [
+   "0"
+  ],
+  "redesign.portalProjects.deletedToast": [
+   "0"
+  ],
+  "redesign.portalProjects.importDone": [
+   "0"
+  ],
+  "redesign.portalProjects.importPartial": [
+   "0",
+   "1"
+  ],
+  "redesign.portalProjects.importPrompt": [
+   "0"
+  ],
+  "redesign.portalProjects.importRetry": [
+   "0"
+  ],
+  "redesign.portalProjects.nameDuplicate": [
+   "0"
+  ],
+  "redesign.portalProjects.nameTooLong": [
+   "0"
+  ],
+  "redesign.portalProjects.newChatIn": [
+   "0"
+  ],
+  "redesign.portalProjects.projectActions": [
+   "0"
+  ],
+  "redesign.portalProjects.renameLabel": [
+   "0"
+  ],
+  "redesign.routines.aboutField": [
+   "0"
+  ],
+  "redesign.routines.agentChat": [
+   "0"
+  ],
+  "redesign.routines.banner.agentNotRunning": [
+   "0"
+  ],
+  "redesign.routines.banner.failed.date": [
+   "0"
+  ],
+  "redesign.routines.banner.failedStreak": [
+   "0"
+  ],
+  "redesign.routines.banner.notDelivered.date": [
+   "0"
+  ],
+  "redesign.routines.banner.retryAt": [
+   "0"
+  ],
+  "redesign.routines.deleteFailed": [
+   "0"
+  ],
+  "redesign.routines.deleted": [
+   "0"
+  ],
+  "redesign.routines.editTitle": [
+   "0"
+  ],
+  "redesign.routines.firstRun": [
+   "0"
+  ],
+  "redesign.routines.fromTemplate": [
+   "0"
+  ],
+  "redesign.routines.newestRuns": [
+   "0"
+  ],
+  "redesign.routines.railAttention": [
+   "0"
+  ],
+  "redesign.routines.runsOnce": [
+   "0"
+  ],
+  "redesign.routines.schedule.daily": [
+   "0"
+  ],
+  "redesign.routines.schedule.everyDays": [
+   "0"
+  ],
+  "redesign.routines.schedule.everyHours": [
+   "0"
+  ],
+  "redesign.routines.schedule.everyMinutes": [
+   "0"
+  ],
+  "redesign.routines.schedule.hourlyAt": [
+   "0"
+  ],
+  "redesign.routines.schedule.monthly": [
+   "0",
+   "1"
+  ],
+  "redesign.routines.schedule.once": [
+   "0",
+   "1"
+  ],
+  "redesign.routines.schedule.weekdays": [
+   "0"
+  ],
+  "redesign.routines.schedule.weekly": [
+   "0",
+   "1"
+  ],
+  "redesign.routines.undoFailed": [
+   "0"
+  ],
+  "redesign.settingsPages.archiveChats.afterDays": [
+   "0"
+  ],
+  "redesign.settingsPages.gateway.agents": [
+   "0"
+  ],
   "remoteDisplayBanner.message": [
    "0"
   ],
@@ -1277,6 +1840,9 @@
    "0"
   ],
   "settings.about.channel.latestRelease": [
+   "0"
+  ],
+  "settings.about.channel.packagedChannelDescription": [
    "0"
   ],
   "settings.about.channel.rollbackAction": [
@@ -1514,6 +2080,10 @@
    "0"
   ],
   "settings.gateway.sshReachable": [
+   "0",
+   "1"
+  ],
+  "settings.gateway.userDevice.status": [
    "0",
    "1"
   ],
@@ -1871,6 +2441,12 @@
   "settings.toolsets.nousAuthNeededMessage": [
    "0"
   ],
+  "settings.toolsets.oauthAuthDoneTitle": [
+   "0"
+  ],
+  "settings.toolsets.oauthAuthFailed": [
+   "0"
+  ],
   "settings.toolsets.postSetupCompleteMessage": [
    "0"
   ],
@@ -1966,6 +2542,12 @@
   "shell.gatewayMenu.machineStatus": [
    "0",
    "1"
+  ],
+  "shell.modelMenu.allowanceRemaining": [
+   "0"
+  ],
+  "shell.modelMenu.allowanceUsed": [
+   "0"
   ],
   "shell.modelMenu.limitedTip": [
    "0",
@@ -2261,6 +2843,22 @@
   "skills.plugins.deepLinkCatalogUnknown": [
    "0"
   ],
+  "skills.plugins.desktopHalfAdoptFailed": [
+   "0"
+  ],
+  "skills.plugins.desktopHalfInApp": [
+   "0",
+   "1"
+  ],
+  "skills.plugins.desktopHalfMismatch": [
+   "0",
+   "1",
+   "2"
+  ],
+  "skills.plugins.desktopHalfRefused": [
+   "0",
+   "1"
+  ],
   "skills.plugins.folderAccess.hint": [
    "0"
   ],
@@ -2287,6 +2885,13 @@
    "0"
   ],
   "skills.plugins.installAgentHereTip": [
+   "0"
+  ],
+  "skills.plugins.pinInspectionFailed": [
+   "0",
+   "1"
+  ],
+  "skills.plugins.pinInspectionMismatch": [
    "0"
   ],
   "skills.plugins.pinnedBadge": [
@@ -2411,6 +3016,9 @@
   "skills.plugins.updatesAvailable": [
    "0"
   ],
+  "skills.plugins.useDesktopHalfInApp": [
+   "0"
+  ],
   "skills.showAllToolsets": [
    "0"
   ],
@@ -2451,6 +3059,9 @@
    "0"
   ],
   "statusStack.coding.commitPlaceholder": [
+   "0"
+  ],
+  "statusStack.coding.pinnedTo": [
    "0"
   ],
   "statusStack.coding.sessionBranches": [
@@ -2554,6 +3165,9 @@
    "1"
   ],
   "statusStack.subagents": [
+   "0"
+  ],
+  "statusStack.tasksRunning": [
    "0"
   ],
   "statusStack.todos": [

@@ -29,6 +29,8 @@ import argparse
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -52,10 +54,36 @@ def desktop_placeholders() -> tuple[str, dict]:
     return doc.get("ref", ""), doc.get("placeholders", {})
 
 
-def fetch(repo: str, ref: str, path: str) -> str:
+RETRYABLE = {429, 500, 502, 503, 504}
+
+
+def fetch(repo: str, ref: str, path: str, attempts: int = 4) -> str:
+    """Fetch a reference file, retrying transient errors.
+
+    raw.githubusercontent.com answers 429 under load — a CI run that dies on the
+    first one reports a red check that has nothing to do with the pack.
+    """
     url = RAW.format(repo=repo, ref=ref, path=path)
-    with urllib.request.urlopen(url, timeout=30) as response:  # noqa: S310 - fixed https host
-        return response.read().decode("utf-8-sig")
+    delay = 2.0
+    last: Exception | None = None
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as response:  # noqa: S310 - fixed https host
+                return response.read().decode("utf-8-sig")
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RETRYABLE or attempt == attempts - 1:
+                raise
+            retry_after = (exc.headers or {}).get("Retry-After", "")
+            wait = float(retry_after) if retry_after.isdigit() else delay
+            last = exc
+        except urllib.error.URLError as exc:
+            if attempt == attempts - 1:
+                raise
+            wait = delay
+            last = exc
+        time.sleep(min(wait, 30.0))
+        delay *= 2
+    raise last if last else RuntimeError(f"could not fetch {url}")
 
 
 def flatten(node, prefix: str = "", out: dict | None = None) -> dict:

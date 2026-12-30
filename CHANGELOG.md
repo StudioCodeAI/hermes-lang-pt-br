@@ -4,7 +4,7 @@ What changed, newest first. The pack tracks `NousResearch/hermes-agent@main`; ev
 revision its figures were measured against. Coverage is `matched / reference` per surface — a text pack
 cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of 5,521 keys.
 
-## Unreleased
+## 1.2.19 — 2026-12-29
 
 - **Resync against `main` @ `f4affc580d`**: upstream opened the redesigned shell copy (`redesign.<area>.*`) to language packs ([#168631](https://github.com/NousResearch/hermes-agent/pull/168631)), so Connections, Routines, Library, the agent pages, first-run, Hermes Cloud machines and the new Settings can now be translated by this pack.
 - **Core (100.0% — 3,586/3,586)**: 44 new keys translated, 3 value-only rewrites, 0 stale.
